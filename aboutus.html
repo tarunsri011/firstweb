@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Pixelonics</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { cardBg: 'rgba(255, 255, 255, 0.88)', accent: '#128c42', textDark: '#1d1d1f', textMuted: '#424245' },
+                    fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'], mono: ['JetBrains Mono', 'monospace'] },
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            background-image: linear-gradient(rgba(245, 245, 247, 0.92), rgba(240, 242, 245, 0.94)), url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=2000&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .glass-nav { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(20px); border-bottom: 1px solid rgba(0,0,0,0.08); }
+        .glass-card { background: rgba(255, 255, 255, 0.88); backdrop-filter: blur(16px); border: 1px solid rgba(0,0,0,0.08); box-shadow: 0 10px 30px rgba(0,0,0,0.06); }
+    </style>
+</head>
+<body class="text-textDark font-sans antialiased">
+    <header class="fixed top-0 left-0 right-0 z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center space-x-3 group">
+                <svg class="w-9 h-9 group-hover:scale-105 transition-transform" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M35 15C15 15 10 32 10 52C10 72 25 85 45 85V65C35 65 30 60 30 52C30 42 38 35 48 35C58 35 65 42 65 52C65 60 58 65 50 65V85C70 85 85 72 85 52C85 32 70 15 45 15H35Z" fill="#128c42"/>
+                    <rect x="10" y="72" width="15" height="15" rx="3" fill="#128c42"/>
+                    <circle cx="48" cy="52" r="11" fill="#f15a24"/>
+                </svg>
+                <span class="text-xl font-bold tracking-wider text-[#128c42]">PIXELONICS</span>
+            </a>
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium">
+                <a href="index.html" class="text-textMuted hover:text-textDark transition-colors">Home</a>
+                <a href="indoor-spatial.html" class="text-textMuted hover:text-textDark transition-colors">Indoor Spatial</a>
+                <a href="cloud-plat.html" class="text-textMuted hover:text-textDark transition-colors">Cloud Solutions</a>
+                <a href="monitoring.html" class="text-textMuted hover:text-textDark transition-colors">Monitoring</a>
+                <a href="agile.html" class="text-textMuted hover:text-textDark transition-colors">Agile</a>
+                <a href="security.html" class="text-textMuted hover:text-textDark transition-colors">Security</a>
+                <a href="aboutus.html" class="text-[#128c42] font-semibold">About Us</a>
+            </nav>
+            <a href="index.html#contact" class="px-5 py-2.5 rounded-full bg-textDark text-white font-semibold text-sm hover:bg-[#128c42] transition-all shadow-md">Get in Touch</a>
+        </div>
+    </header>
+
+    <main class="pt-36 pb-28">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-green-50 border border-green-200 text-[#128c42] text-xs font-mono uppercase tracking-widest mb-6 shadow-sm">
+                <span>Corporate Overview</span>
+            </div>
+            <h1 class="text-4xl md:text-6xl font-extrabold text-textDark tracking-tight mb-6 max-w-4xl">About Pixelonics</h1>
+            <p class="text-lg md:text-xl text-textMuted max-w-3xl mb-12 leading-relaxed">
+                We’re a technology partner obsessed with operational precision, scalable systems, and engineering excellence.
+            </p>
+
+            <div class="glass-card rounded-3xl p-8 md:p-12 space-y-8 max-w-4xl mb-16 border border-gray-200 shadow-xl">
+                <h3 class="text-2xl font-bold text-textDark">Our Philosophy</h3>
+                <p class="text-textMuted leading-relaxed text-base">
+                    Pixelonics (Groen Pixelonics Tech Solutions LLP) was founded with a singular vision: to bridge the gap between complex enterprise IT requirements and flawless execution. We believe that technology should empower businesses to scale organically without operational bottlenecks.
+                </p>
+                <p class="text-textMuted leading-relaxed text-base">
+                    From optimizing indoor navigation spatial maps for massive commercial venues to orchestrating robust AWS and Azure cloud environments and implementing real-time observability through Splunk and ServiceNOW, our multidisciplinary team delivers corporate-grade expertise tailored to your goals.
+                </p>
+                <div class="pt-4 border-t border-gray-200 text-xs font-mono text-textMuted">
+                    Reg. Entity: Groen Pixelonics Tech Solutions LLP • Chennai, India
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="border-t border-gray-200 bg-white/90 backdrop-blur-md py-12 text-textMuted text-xs text-center shadow-lg">
+        <p>© 2026 Pixelonics (Groen Pixelonics Tech Solutions LLP). All Rights Reserved.</p>
+    </footer>
+    <script>lucide.createIcons();</script>
+</body>
+</html>

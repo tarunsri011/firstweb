@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Us | Pixelonics</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { cardBg: 'rgba(255, 255, 255, 0.88)', accent: '#128c42', textDark: '#1d1d1f', textMuted: '#424245' },
+                    fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'], mono: ['JetBrains Mono', 'monospace'] },
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            background-image: linear-gradient(rgba(245, 245, 247, 0.92), rgba(240, 242, 245, 0.94)), url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=2000&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .glass-nav { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(20px); border-bottom: 1px solid rgba(0,0,0,0.08); }
+        .glass-card { background: rgba(255, 255, 255, 0.88); backdrop-filter: blur(16px); border: 1px solid rgba(0,0,0,0.08); box-shadow: 0 10px 30px rgba(0,0,0,0.06); }
+    </style>
+</head>
+<body class="text-textDark font-sans antialiased">
+    <!-- Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center space-x-3 group">
+                <svg class="w-9 h-9 group-hover:scale-105 transition-transform" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M35 15C15 15 10 32 10 52C10 72 25 85 45 85V65C35 65 30 60 30 52C30 42 38 35 48 35C58 35 65 42 65 52C65 60 58 65 50 65V85C70 85 85 72 85 52C85 32 70 15 45 15H35Z" fill="#128c42"/>
+                    <rect x="10" y="72" width="15" height="15" rx="3" fill="#128c42"/>
+                    <circle cx="48" cy="52" r="11" fill="#f15a24"/>
+                </svg>
+                <span class="text-xl font-bold tracking-wider text-[#128c42]">PIXELONICS</span>
+            </a>
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium">
+                <a href="index.html" class="text-textMuted hover:text-textDark transition-colors">Home</a>
+                <a href="aboutus.html" class="text-textMuted hover:text-textDark transition-colors">About Us</a>
+                <a href="joinus.html" class="text-[#128c42] font-semibold">Join Us</a>
+            </nav>
+            <a href="index.html#contact" class="px-5 py-2.5 rounded-full bg-textDark text-white font-semibold text-sm hover:bg-[#128c42] transition-all shadow-md">Get in Touch</a>
+        </div>
+    </header>
+
+    <main class="pt-36 pb-28">
+        <div class="max-w-4xl mx-auto px-6 space-y-12">
+            <!-- Header Section -->
+            <div class="space-y-4">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-textDark tracking-tight">Build the Future of Enterprise IT.</h1>
+                <p class="text-lg text-textMuted leading-relaxed">
+                    We are always looking for exceptional engineers, cloud architects, GIS specialists, and agile practitioners to join our growing team in Chennai.
+                </p>
+            </div>
+
+            <!-- Open Roles Card -->
+            <div id="roles-section" class="glass-card rounded-3xl p-8 md:p-10 border border-gray-200 shadow-xl space-y-6">
+                <div>
+                    <h2 class="text-2xl font-bold text-textDark mb-2">Open Roles</h2>
+                    <p class="text-sm text-textMuted">Send your resume and portfolio to <a href="mailto:info@pixelonics.com" class="text-[#128c42] hover:underline">info@pixelonics.com</a> with the position title in the subject line, or fill out our application form below.</p>
+                </div>
+
+                <div class="space-y-4 pt-2">
+                    <div class="p-5 rounded-2xl bg-white border border-gray-200 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-sm">
+                        <div>
+                            <h3 class="text-textDark font-semibold text-base">Senior Cloud DevOps Engineer (AWS/Azure)</h3>
+                            <p class="text-xs text-textMuted mt-1">Chennai, India • Full-time</p>
+                        </div>
+                        <button onclick="openApplication('Senior Cloud DevOps Engineer (AWS/Azure)')" class="px-6 py-2.5 rounded-xl bg-[#128c42] text-white text-xs font-semibold hover:bg-green-700 transition-colors shadow-md">Apply</button>
+                    </div>
+
+                    <div class="p-5 rounded-2xl bg-white border border-gray-200 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-sm">
+                        <div>
+                            <h3 class="text-textDark font-semibold text-base">GIS & Indoor Spatial Data Specialist</h3>
+                            <p class="text-xs text-textMuted mt-1">Chennai, India • Full-time</p>
+                        </div>
+                        <button onclick="openApplication('GIS & Indoor Spatial Data Specialist')" class="px-6 py-2.5 rounded-xl bg-[#128c42] text-white text-xs font-semibold hover:bg-green-700 transition-colors shadow-md">Apply</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Application Form Section -->
+            <div id="application-form-container" class="hidden glass-card rounded-3xl p-8 md:p-12 border border-gray-200 shadow-2xl space-y-8">
+                <div class="flex items-center justify-between border-b border-gray-200 pb-4">
+                    <div>
+                        <h2 class="text-2xl font-bold text-textDark">Job Application Form</h2>
+                        <p id="selected-role-title" class="text-sm text-[#128c42] font-medium mt-1">Position</p>
+                    </div>
+                    <button onclick="closeApplication()" class="text-xs text-textMuted hover:text-textDark font-mono underline">← Back to Roles</button>
+                </div>
+
+                <form id="job-application-form" class="space-y-6" onsubmit="handleJobSubmit(event)">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-xs font-mono text-textMuted uppercase font-semibold">Full Name*</label>
+                            <input type="text" required class="w-full bg-white border border-gray-300 rounded-xl px-4 py-3 text-textDark text-sm focus:outline-none focus:border-[#128c42] shadow-sm" placeholder="Enter Your Full Name">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-mono text-textMuted uppercase font-semibold">Email*</label>
+                            <input type="email" required class="w-full bg-white border border-gray-300 rounded-xl px-4 py-3 text-textDark text-sm focus:outline-none focus:border-[#128c42] shadow-sm" placeholder="Enter Your Email Address for Communication">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-xs font-mono text-textMuted uppercase font-semibold">Gender*</label>
+                            <select required class="w-full bg-white border border-gray-300 rounded-xl px-4 py-3 text-textDark text-sm focus:outline-none focus:border-[#128c42] shadow-sm">
+                                <option value="">Select Your Gender</option>
+                                <option value="Male">Male</option>
+                                <option value="Female">Female</option>
+                                <option value="Other">Other</option>
+                                <option value="Prefer not to say">Prefer not to say</option>
+                            </select>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-mono text-textMuted uppercase font-semibold">Phone*</label>
+                            <input type="tel" required class="w-full bg-white border border-gray-300 rounded-xl px-4 py-3 text-textDark text-sm focus:outline-none focus:border-[#128c42] shadow-sm" placeholder="10 Digit Mobile Number">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-xs font-mono text-textMuted uppercase font-semibold">Your LinkedIn Profile*</label>
+                            <input type="url" required class="w-full bg-white border border-gray-300 rounded-xl px-4 py-3 text-textDark text-sm focus:outline-none focus:border-[#128c42] shadow-sm" placeholder="Copy and paste your LinkedIn Link">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-mono text-textMuted uppercase font-semibold">Current Location*</label>
+                            <input type="text" required class="w-full bg-white border border-gray-300 rounded-xl px-4 py-3 text-textDark text-sm focus:outline-none focus:border-[#128c42] shadow-sm" placeholder="Enter Your Current Location">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-xs font-mono text-textMuted uppercase font-semibold">Relocation*</label>
+                            <select required class="w-full bg-white border border-gray-300 rounded-xl px-4 py-3 text-textDark text-sm focus:outline-none focus:border-[#128c42] shadow-sm">
+                                <option value="">Are You Willing to Relocate?</option>
+                                <option value="Yes">Yes</option>
+                                <option value="No">No</option>
+                                <option value="Open">Open</option>
+                            </select>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-mono text-textMuted uppercase font-semibold">Work Mode*</label>
+                            <select required class="w-full bg-white border border-gray-300 rounded-xl px-4 py-3 text-textDark text-sm focus:outline-none focus:border-[#128c42] shadow-sm">
+                                <option value="">What is Your Preferred Work Mode?</option>
+                                <option value="On-site">On-site</option>
+                                <option value="Hybrid">Hybrid</option>
+                                <option value="Remote">Remote</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-xs font-mono text-textMuted uppercase font-semibold">Education*</label>
+                            <input type="text" required class="w-full bg-white border border-gray-300 rounded-xl px-4 py-3 text-textDark text-sm focus:outline-none focus:border-[#128c42] shadow-sm" placeholder="Select your highest qualification">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-mono text-textMuted uppercase font-semibold">Experience*</label>
+                            <input type="text" required class="w-full bg-white border border-gray-300 rounded-xl px-4 py-3 text-textDark text-sm focus:outline-none focus:border-[#128c42] shadow-sm" placeholder="Select Your Experience Level">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-xs font-mono text-textMuted uppercase font-semibold">Past Company</label>
+                            <input type="text" class="w-full bg-white border border-gray-300 rounded-xl px-4 py-3 text-textDark text-sm focus:outline-none focus:border-[#128c42] shadow-sm" placeholder="Leave blank if you're a fresher">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-mono text-textMuted uppercase font-semibold">Past Company Salary</label>
+                            <input type="text" class="w-full bg-white border border-gray-300 rounded-xl px-4 py-3 text-textDark text-sm focus:outline-none focus:border-[#128c42] shadow-sm" placeholder="Leave blank if you're a fresher">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-xs font-mono text-textMuted uppercase font-semibold">Joining Us*</label>
+                            <input type="text" required class="w-full bg-white border border-gray-300 rounded-xl px-4 py-3 text-textDark text-sm focus:outline-none focus:border-[#128c42] shadow-sm" placeholder="When Can We Expect to See You With Us?">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-mono text-textMuted uppercase font-semibold">Applying For*</label>
+                            <input type="text" id="form-applying-for" required readonly class="w-full bg-gray-100 border border-gray-300 rounded-xl px-4 py-3 text-textDark text-sm shadow-sm">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-mono text-textMuted uppercase font-semibold">Expected Salary*</label>
+                            <input type="text" required class="w-full bg-white border border-gray-300 rounded-xl px-4 py-3 text-textDark text-sm focus:outline-none focus:border-[#128c42] shadow-sm" placeholder="What is your expected salary?">
+                        </div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-xs font-mono text-textMuted uppercase font-semibold">How did you hear about us?*</label>
+                        <select required class="w-full bg-white border border-gray-300 rounded-xl px-4 py-3 text-textDark text-sm focus:outline-none focus:border-[#128c42] shadow-sm">
+                            <option value="">Select How You Came to Know About Pixelonics</option>
+                            <option value="LinkedIn">LinkedIn</option>
+                            <option value="Website">Website</option>
+                            <option value="Referral">Referral</option>
+                            <option value="Job Portal">Job Portal</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-xs font-mono text-textMuted uppercase font-semibold">Upload Resume*</label>
+                        <div class="flex items-center gap-4">
+                            <input type="file" required class="w-full bg-emerald-50/50 border border-emerald-200 rounded-xl px-4 py-3 text-textDark text-sm file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-[#128c42] file:text-white hover:file:bg-green-700 shadow-sm">
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-3 pt-2">
+                        <input type="checkbox" id="privacy-consent" required class="w-4 h-4 text-[#128c42] border-gray-300 rounded focus:ring-green-500">
+                        <label for="privacy-consent" class="text-xs text-textMuted">
+                            I agree to the <a href="privacy.html" class="text-[#128c42] hover:underline">Privacy Policy</a> and consent to the collection and use of my information by Pixelonics.
+                        </label>
+                    </div>
+
+                    <div class="pt-4">
+                        <button type="submit" class="px-8 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm transition-all shadow-lg shadow-emerald-600/25 flex items-center justify-center space-x-2">
+                            <span>Submit Application</span>
+                            <i data-lucide="check-circle" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+
+                    <div id="job-success" class="hidden p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-700 text-sm text-center font-medium shadow-sm">
+                        Application submitted successfully! Our talent acquisition team will review your credentials and get back to you shortly.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="border-t border-gray-200 bg-white/90 backdrop-blur-md py-12 text-textMuted text-xs text-center shadow-lg">
+        <p>© 2026 Pixelonics (Groen Pixelonics Tech Solutions LLP). All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        function openApplication(roleName) {
+            document.getElementById('roles-section').classList.add('hidden');
+            const formContainer = document.getElementById('application-form-container');
+            formContainer.classList.remove('hidden');
+            document.getElementById('selected-role-title').innerText = "Applying for: " + roleName;
+            document.getElementById('form-applying-for').value = roleName;
+            window.scrollTo({ top: 300, behavior: 'smooth' });
+        }
+
+        function closeApplication() {
+            document.getElementById('application-form-container').classList.add('hidden');
+            document.getElementById('roles-section').classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function handleJobSubmit(e) {
+            e.preventDefault();
+            const successDiv = document.getElementById('job-success');
+            successDiv.classList.remove('hidden');
+            e.target.reset();
+            setTimeout(() => {
+                successDiv.classList.add('hidden');
+                closeApplication();
+            }, 5000);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | Pixelonics</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { cardBg: 'rgba(255, 255, 255, 0.88)', accent: '#128c42', textDark: '#1d1d1f', textMuted: '#424245' },
+                    fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'], mono: ['JetBrains Mono', 'monospace'] },
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            background-image: linear-gradient(rgba(245, 245, 247, 0.92), rgba(240, 242, 245, 0.94)), url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=2000&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .glass-nav { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(20px); border-bottom: 1px solid rgba(0,0,0,0.08); }
+        .glass-card { background: rgba(255, 255, 255, 0.88); backdrop-filter: blur(16px); border: 1px solid rgba(0,0,0,0.08); box-shadow: 0 10px 30px rgba(0,0,0,0.06); }
+    </style>
+</head>
+<body class="text-textDark font-sans antialiased">
+    <header class="fixed top-0 left-0 right-0 z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center space-x-3 group">
+                <svg class="w-9 h-9 group-hover:scale-105 transition-transform" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M35 15C15 15 10 32 10 52C10 72 25 85 45 85V65C35 65 30 60 30 52C30 42 38 35 48 35C58 35 65 42 65 52C65 60 58 65 50 65V85C70 85 85 72 85 52C85 32 70 15 45 15H35Z" fill="#128c42"/>
+                    <rect x="10" y="72" width="15" height="15" rx="3" fill="#128c42"/>
+                    <circle cx="48" cy="52" r="11" fill="#f15a24"/>
+                </svg>
+                <span class="text-xl font-bold tracking-wider text-[#128c42]">PIXELONICS</span>
+            </a>
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium">
+                <a href="index.html" class="text-textMuted hover:text-textDark transition-colors">Home</a>
+                <a href="aboutus.html" class="text-textMuted hover:text-textDark transition-colors">About Us</a>
+            </nav>
+            <a href="index.html#contact" class="px-5 py-2.5 rounded-full bg-textDark text-white font-semibold text-sm hover:bg-[#128c42] transition-all shadow-md">Get in Touch</a>
+        </div>
+    </header>
+
+    <main class="pt-36 pb-28">
+        <div class="max-w-4xl mx-auto px-6">
+            <h1 class="text-4xl font-extrabold text-textDark tracking-tight mb-6">Privacy Policy</h1>
+            <p class="text-xs font-mono text-textMuted mb-8">Last updated: January 2026</p>
+
+            <div class="glass-card rounded-3xl p-8 md:p-12 space-y-6 border border-gray-200 text-textMuted text-sm leading-relaxed shadow-xl">
+                <h3 class="text-xl font-bold text-textDark">1. Introduction</h3>
+                <p>Groen Pixelonics Tech Solutions LLP ("Pixelonics", "we", "our", or "us") respects your privacy and is committed to protecting your personal data. This privacy policy explains how we handle information collected through our website and services.</p>
+
+                <h3 class="text-xl font-bold text-textDark pt-4">2. Information We Collect</h3>
+                <p>We collect information you provide directly to us through our contact forms, including name, email address, corporate affiliation, and project inquiries.</p>
+
+                <h3 class="text-xl font-bold text-textDark pt-4">3. Use of Information</h3>
+                <p>Information collected is used solely to respond to inquiries, provide requested IT and spatial solutions, and improve our services.</p>
+
+                <h3 class="text-xl font-bold text-textDark pt-4">4. Contact Us</h3>
+                <p>If you have questions regarding this Privacy Policy, please contact us at <a href="mailto:info@pixelonics.com" class="text-[#128c42] hover:underline">info@pixelonics.com</a> or at our registered office in Chennai, India.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="border-t border-gray-200 bg-white/90 backdrop-blur-md py-12 text-textMuted text-xs text-center shadow-lg">
+        <p>© 2026 Pixelonics (Groen Pixelonics Tech Solutions LLP). All Rights Reserved.</p>
+    </footer>
+    <script>lucide.createIcons();</script>
+</body>
+</html>

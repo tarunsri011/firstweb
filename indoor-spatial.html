@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indoor Spatial Intelligence Solutions | Pixelonics</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { cardBg: 'rgba(255, 255, 255, 0.88)', accent: '#128c42', textDark: '#1d1d1f', textMuted: '#424245' },
+                    fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'], mono: ['JetBrains Mono', 'monospace'] },
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            background-image: linear-gradient(rgba(245, 245, 247, 0.92), rgba(240, 242, 245, 0.94)), url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=2000&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .glass-nav { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(20px); border-bottom: 1px solid rgba(0,0,0,0.08); }
+        .glass-card { background: rgba(255, 255, 255, 0.88); backdrop-filter: blur(16px); border: 1px solid rgba(0,0,0,0.08); box-shadow: 0 10px 30px rgba(0,0,0,0.06); }
+        .img-hover-zoom img { transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1); }
+        .img-hover-zoom:hover img { transform: scale(1.04); }
+    </style>
+</head>
+<body class="text-textDark font-sans antialiased">
+
+    <!-- Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center space-x-3 group">
+                <svg class="w-10 h-10 group-hover:scale-105 transition-transform" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M45 12C24 12 12 28 12 48C12 68 28 84 48 84C58 84 66 80 72 74L61 63C57 67 53 69 48 69C36 69 27 60 27 48C27 36 36 27 48 27C60 27 69 36 69 48C69 53 67 58 63 62L74 73C80 66 84 58 84 48C84 28 68 12 45 12Z" fill="#128c42"/>
+                    <rect x="12" y="61" width="16" height="21" fill="#128c42"/>
+                    <path d="M48 37C41 37 36 42 36 49C36 57 48 65 48 65C48 65 60 57 60 49C60 42 55 37 48 37Z" fill="#f15a24"/>
+                </svg>
+                <span class="text-xl font-bold tracking-wider text-[#128c42]">PIXELONICS</span>
+            </a>
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium">
+                <a href="index.html" class="text-textMuted hover:text-textDark transition-colors">Home</a>
+                <a href="indoor-spatial.html" class="text-[#128c42] font-semibold">Indoor Spatial</a>
+                <a href="cloud-plat.html" class="text-textMuted hover:text-textDark transition-colors">Cloud Solutions</a>
+                <a href="monitoring.html" class="text-textMuted hover:text-textDark transition-colors">Monitoring</a>
+                <a href="agile.html" class="text-textMuted hover:text-textDark transition-colors">Agile</a>
+                <a href="security.html" class="text-textMuted hover:text-textDark transition-colors">Security</a>
+                <a href="aboutus.html" class="text-textMuted hover:text-textDark transition-colors">About Us</a>
+            </nav>
+            <a href="index.html#contact" class="px-5 py-2.5 rounded-full bg-textDark text-white font-semibold text-sm hover:bg-[#128c42] transition-all shadow-md">Get in Touch</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="pt-36 pb-28">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-green-50 border border-green-200 text-[#128c42] text-xs font-mono uppercase tracking-widest mb-6 shadow-sm">
+                <span>Specialized Service Division</span>
+            </div>
+            
+            <h1 class="text-4xl md:text-6xl font-extrabold text-textDark tracking-tight mb-6 max-w-4xl">
+                Indoor Spatial Intelligence Solutions
+            </h1>
+            
+            <p class="text-lg md:text-xl text-textMuted max-w-3xl mb-12 leading-relaxed">
+                Transform complex physical venues into precision digital environments. We deliver end-to-end spatial data processing, wayfinding map maintenance, and GIS standardization.
+            </p>
+
+            <div class="glass-card rounded-3xl overflow-hidden mb-16 border border-gray-200 img-hover-zoom shadow-2xl">
+                <div class="relative h-[380px] md:h-[480px]">
+                    <img src="https://images.unsplash.com/photo-1567449303183-ae0d6ed1498e?auto=format&fit=crop&w=1600&q=80" alt="Modern Shopping Mall Interior Indoor Navigation" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                    <div class="absolute bottom-8 left-8 right-8">
+                        <div class="text-xs font-mono text-green-400 mb-2">ADVANCED INDOOR MAPPING SYSTEMS</div>
+                        <h2 class="text-2xl md:text-3xl font-bold text-white">Precision Mall Navigation & GeoJSON Pipelines</h2>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sub-service Cards with Real Professional Images -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-20">
+                <div class="glass-card rounded-3xl overflow-hidden shadow-xl img-hover-zoom flex flex-col">
+                    <div class="h-52 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=80" alt="Wayfinding Map Maintenance" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-white/95 via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <div class="w-10 h-10 rounded-xl bg-green-50 flex items-center justify-center text-[#128c42] mb-3 shadow-sm">
+                                <i data-lucide="map" class="w-5 h-5"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-textDark mb-2">Indoor Wayfinding Map Maintenance</h3>
+                            <p class="text-textMuted text-sm leading-relaxed">
+                                Keep indoor navigation systems accurate and up to date. We continuously update nodes, routing graphs, POI databases, and floor-level geometry for malls, airports, transit hubs, and corporate campuses.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-3xl overflow-hidden shadow-xl img-hover-zoom flex flex-col">
+                    <div class="h-52 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1508739773434-c26b3d09e071?auto=format&fit=crop&w=800&q=80" alt="GeoJSON Data Processing" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-white/95 via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <div class="w-10 h-10 rounded-xl bg-green-50 flex items-center justify-center text-[#128c42] mb-3 shadow-sm">
+                                <i data-lucide="database" class="w-5 h-5"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-textDark mb-2">GeoJSON Data Processing & Management</h3>
+                            <p class="text-textMuted text-sm leading-relaxed">
+                                Structure, validate, and optimize geospatial datasets. Our pipelines convert raw CAD files and blueprints into clean, lightweight GeoJSON formats ready for real-time rendering.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-3xl overflow-hidden shadow-xl img-hover-zoom flex flex-col">
+                    <div class="h-52 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80" alt="Venue Graphic Asset Integration" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-white/95 via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <div class="w-10 h-10 rounded-xl bg-green-50 flex items-center justify-center text-[#128c42] mb-3 shadow-sm">
+                                <i data-lucide="layers" class="w-5 h-5"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-textDark mb-2">Venue Graphic Asset Integration & Maintenance</h3>
+                            <p class="text-textMuted text-sm leading-relaxed">
+                                Seamlessly integrate vector icons, brand assets, thematic overlays, and localized floor visual layers into your core mapping applications with immaculate design precision.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-3xl overflow-hidden shadow-xl img-hover-zoom flex flex-col">
+                    <div class="h-52 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80" alt="GIS Data Conversion" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-white/95 via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <div class="w-10 h-10 rounded-xl bg-green-50 flex items-center justify-center text-[#128c42] mb-3 shadow-sm">
+                                <i data-lucide="globe" class="w-5 h-5"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-textDark mb-2">GIS Data Conversion & Format Standardization</h3>
+                            <p class="text-textMuted text-sm leading-relaxed">
+                                Bridge disparate GIS standards across platforms. Our pipelines convert SHP, KML, CAD, and proprietary formats into universal spatial schemas guaranteed for enterprise interoperability.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card rounded-3xl p-10 md:p-14 text-center max-w-4xl mx-auto space-y-6 border border-green-200 shadow-2xl">
+                <h2 class="text-2xl md:text-3xl font-bold text-textDark">Ready to elevate your spatial infrastructure?</h2>
+                <p class="text-textMuted text-sm max-w-xl mx-auto">Partner with Pixelonics to build robust indoor mapping and GIS pipelines tailored to your enterprise scale.</p>
+                <div class="pt-4">
+                    <a href="index.html#contact" class="px-8 py-4 rounded-full bg-[#128c42] hover:bg-green-700 text-white font-semibold text-sm transition-all shadow-lg shadow-[#128c42]/25 inline-flex items-center space-x-2">
+                        <span>Consult Our Spatial Experts</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="border-t border-gray-200 bg-white/90 backdrop-blur-md py-12 text-textMuted text-xs text-center shadow-lg">
+        <p>© 2026 Pixelonics (Groen Pixelonics Tech Solutions LLP). All Rights Reserved.</p>
+    </footer>
+    <script>lucide.createIcons();</script>
+</body>
+</html>
