@@ -64,6 +64,14 @@
         .img-hover-zoom:hover img {
             transform: scale(1.04);
         }
+        /* Hide scrollbar for clean carousel look */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
     </style>
 </head>
 <body class="text-textDark font-sans antialiased selection:bg-[#128c42] selection:text-white">
@@ -74,7 +82,7 @@
             <a href="#" class="flex items-center space-x-3 group">
                 <!-- Exact Pixelonics Logo SVG matching Image 1 -->
                 <svg class="w-10 h-10 group-hover:scale-105 transition-transform" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M45 15C24 15 12 30 12 50C12 70 28 85 48 85C58 85 66 81 73 75L62 64C57 68 53 70 48 70C36 70 27 61 27 50C27 39 36 30 48 30C60 30 69 39 69 50C69 55 67 60 63 64L74 75C80 68 84 60 84 50C84 30 68 15 45 15Z" fill="#128c42"/>
+                    <path d="M45 15C24 15 12 30 12 50C12 70 28 85 48 85C58 85 66 81 73 75L62 64C57 68 53 70 48 70C36 70 27 61 27 50C27 39 36 30 48 30C60 30 69 39 69 50C69 55 67 60 63 64L74 73C80 66 84 58 84 48C84 30 68 15 45 15Z" fill="#128c42"/>
                     <rect x="12" y="62" width="16" height="20" rx="3" fill="#128c42"/>
                     <ellipse cx="48" cy="50" rx="10" ry="12" fill="#f15a24"/>
                 </svg>
@@ -182,7 +190,7 @@
             </p>
 
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-                <a href="#services-grid" class="w-full sm:w-auto px-8 py-4 rounded-full bg-[#128c42] hover:bg-green-700 text-white font-semibold text-sm transition-all shadow-xl shadow-[#128c42]/25 flex items-center justify-center space-x-3 group">
+                <a href="#services-slider" class="w-full sm:w-auto px-8 py-4 rounded-full bg-[#128c42] hover:bg-green-700 text-white font-semibold text-sm transition-all shadow-xl shadow-[#128c42]/25 flex items-center justify-center space-x-3 group">
                     <span>Explore Our Solutions</span>
                     <i data-lucide="arrow-down" class="w-4 h-4 group-hover:translate-y-1 transition-transform"></i>
                 </a>
@@ -192,128 +200,157 @@
             </div>
         </div>
 
-        <!-- All 5 Core Services Visible Right on the Home Page -->
-        <div id="services-grid" class="max-w-7xl mx-auto px-6 mt-20 relative">
-            <div class="text-center max-w-3xl mx-auto mb-12">
-                <h2 class="text-xs font-mono text-[#128c42] uppercase tracking-widest mb-3">Core Divisions</h2>
-                <h3 class="text-3xl md:text-4xl font-extrabold text-textDark tracking-tight">Explore Our Enterprise Services</h3>
+        <!-- Lenovo CES Style Interactive Services Carousel Slider -->
+        <div id="services-slider" class="max-w-7xl mx-auto px-6 mt-24 relative">
+            <div class="flex flex-col md:flex-row items-start md:items-end justify-between mb-10 gap-4">
+                <div>
+                    <span class="text-xs font-mono text-[#128c42] uppercase tracking-widest block mb-2">Services</span>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-textDark tracking-tight">What We Do</h2>
+                </div>
+                <!-- Carousel Navigation Arrows (Lenovo Style) -->
+                <div class="flex items-center space-x-3">
+                    <button onclick="scrollSlider(-1)" aria-label="Previous Slide" class="w-12 h-12 rounded-full glass-card flex items-center justify-center hover:bg-[#128c42] hover:text-white transition-all text-textDark shadow-md">
+                        <i data-lucide="arrow-left" class="w-5 h-5"></i>
+                    </button>
+                    <button onclick="scrollSlider(1)" aria-label="Next Slide" class="w-12 h-12 rounded-full glass-card flex items-center justify-center hover:bg-[#128c42] hover:text-white transition-all text-textDark shadow-md">
+                        <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </button>
+                </div>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Service 1: Indoor Spatial -->
-                <a href="indoor-spatial.html" class="glass-card rounded-3xl overflow-hidden shadow-xl img-hover-zoom flex flex-col group">
-                    <div class="h-52 overflow-hidden relative">
-                        <img src="https://images.unsplash.com/photo-1567449303183-ae0d6ed1498e?auto=format&fit=crop&w=800&q=80" alt="Indoor Spatial Intelligence" class="w-full h-full object-cover">
-                        <div class="absolute inset-0 bg-gradient-to-t from-white/95 via-transparent to-transparent"></div>
-                    </div>
-                    <div class="p-8 flex-1 flex flex-col justify-between space-y-4">
-                        <div>
-                            <div class="w-10 h-10 rounded-xl bg-green-50 flex items-center justify-center text-[#128c42] mb-3 shadow-sm">
-                                <i data-lucide="map-pinned" class="w-5 h-5"></i>
+            <!-- Horizontal Carousel Container -->
+            <div id="slider-container" class="flex gap-8 overflow-x-auto no-scrollbar scroll-smooth pb-8 pt-2 px-1">
+                
+                <!-- Card 1: Indoor Spatial -->
+                <div class="min-w-[320px] md:min-w-[400px] flex-1 glass-card rounded-3xl overflow-hidden shadow-xl img-hover-zoom flex flex-col group">
+                    <div class="p-4">
+                        <div class="h-56 overflow-hidden rounded-2xl relative">
+                            <img src="https://images.unsplash.com/photo-1567449303183-ae0d6ed1498e?auto=format&fit=crop&w=800&q=80" alt="Spatial Intelligence" class="w-full h-full object-cover">
+                            <div class="absolute top-4 left-4">
+                                <span class="px-3 py-1 rounded-full bg-black/60 backdrop-blur-md text-white text-[11px] font-mono uppercase tracking-wider">Spatial Intelligence</span>
                             </div>
-                            <h4 class="text-xl font-bold text-textDark mb-2 group-hover:text-[#128c42] transition-colors">Indoor Spatial Intelligence</h4>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-textDark mb-2">Indoor Spatial Intelligence Solutions</h3>
                             <p class="text-textMuted text-sm leading-relaxed">
-                                Indoor wayfinding map maintenance, GeoJSON data processing, venue graphic asset integration, and GIS format standardization.
+                                Continuous map updates, GeoJSON structuring, venue graphic asset integration, and GIS standardization for commercial venues.
                             </p>
                         </div>
-                        <div class="text-xs font-semibold text-[#128c42] flex items-center gap-1 pt-2">
-                            <span>Explore Division</span>
-                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        <div class="pt-2">
+                            <a href="indoor-spatial.html" class="inline-flex items-center space-x-2 text-[#128c42] font-semibold text-sm group/link">
+                                <span>Enquire Now</span>
+                                <i data-lucide="arrow-right" class="w-4 h-4 group-hover/link:translate-x-1 transition-transform"></i>
+                            </a>
                         </div>
                     </div>
-                </a>
+                </div>
 
-                <!-- Service 2: Cloud Solutions -->
-                <a href="cloud-plat.html" class="glass-card rounded-3xl overflow-hidden shadow-xl img-hover-zoom flex flex-col group">
-                    <div class="h-52 overflow-hidden relative">
-                        <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=800&q=80" alt="Cloud Solutions" class="w-full h-full object-cover">
-                        <div class="absolute inset-0 bg-gradient-to-t from-white/95 via-transparent to-transparent"></div>
-                    </div>
-                    <div class="p-8 flex-1 flex flex-col justify-between space-y-4">
-                        <div>
-                            <div class="w-10 h-10 rounded-xl bg-green-50 flex items-center justify-center text-[#128c42] mb-3 shadow-sm">
-                                <i data-lucide="cloud" class="w-5 h-5"></i>
+                <!-- Card 2: Cloud Solutions -->
+                <div class="min-w-[320px] md:min-w-[400px] flex-1 glass-card rounded-3xl overflow-hidden shadow-xl img-hover-zoom flex flex-col group">
+                    <div class="p-4">
+                        <div class="h-56 overflow-hidden rounded-2xl relative">
+                            <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=800&q=80" alt="Cloud Solutions" class="w-full h-full object-cover">
+                            <div class="absolute top-4 left-4">
+                                <span class="px-3 py-1 rounded-full bg-black/60 backdrop-blur-md text-white text-[11px] font-mono uppercase tracking-wider">Cloud Solutions</span>
                             </div>
-                            <h4 class="text-xl font-bold text-textDark mb-2 group-hover:text-[#128c42] transition-colors">Cloud Solutions</h4>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-textDark mb-2">Cloud Solutions</h3>
                             <p class="text-textMuted text-sm leading-relaxed">
-                                Enterprise-grade AWS infrastructure services and Microsoft Azure cloud architecture built for resilient scale and zero downtime.
+                                AWS infrastructure services and Microsoft Azure enterprise cloud migration and high-availability architecture.
                             </p>
                         </div>
-                        <div class="text-xs font-semibold text-[#128c42] flex items-center gap-1 pt-2">
-                            <span>Explore Division</span>
-                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        <div class="pt-2">
+                            <a href="cloud-plat.html" class="inline-flex items-center space-x-2 text-[#128c42] font-semibold text-sm group/link">
+                                <span>Enquire Now</span>
+                                <i data-lucide="arrow-right" class="w-4 h-4 group-hover/link:translate-x-1 transition-transform"></i>
+                            </a>
                         </div>
                     </div>
-                </a>
+                </div>
 
-                <!-- Service 3: Monitoring & Ticketing -->
-                <a href="monitoring.html" class="glass-card rounded-3xl overflow-hidden shadow-xl img-hover-zoom flex flex-col group">
-                    <div class="h-52 overflow-hidden relative">
-                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Monitoring & Ticketing" class="w-full h-full object-cover">
-                        <div class="absolute inset-0 bg-gradient-to-t from-white/95 via-transparent to-transparent"></div>
-                    </div>
-                    <div class="p-8 flex-1 flex flex-col justify-between space-y-4">
-                        <div>
-                            <div class="w-10 h-10 rounded-xl bg-green-50 flex items-center justify-center text-[#128c42] mb-3 shadow-sm">
-                                <i data-lucide="activity" class="w-5 h-5"></i>
+                <!-- Card 3: Monitoring & Ticketing -->
+                <div class="min-w-[320px] md:min-w-[400px] flex-1 glass-card rounded-3xl overflow-hidden shadow-xl img-hover-zoom flex flex-col group">
+                    <div class="p-4">
+                        <div class="h-56 overflow-hidden rounded-2xl relative">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Monitoring & Ticketing" class="w-full h-full object-cover">
+                            <div class="absolute top-4 left-4">
+                                <span class="px-3 py-1 rounded-full bg-black/60 backdrop-blur-md text-white text-[11px] font-mono uppercase tracking-wider">Monitoring & Ticketing</span>
                             </div>
-                            <h4 class="text-xl font-bold text-textDark mb-2 group-hover:text-[#128c42] transition-colors">Monitoring & Ticketing</h4>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-textDark mb-2">Monitoring & Ticketing Solutions</h3>
                             <p class="text-textMuted text-sm leading-relaxed">
-                                Splunk real-time telemetry, JIRA agile workflow management, and ServiceNOW enterprise ITSM ticketing automation.
+                                Splunk real-time integration, agile JIRA workflow management, and ServiceNOW ticketing automation.
                             </p>
                         </div>
-                        <div class="text-xs font-semibold text-[#128c42] flex items-center gap-1 pt-2">
-                            <span>Explore Division</span>
-                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        <div class="pt-2">
+                            <a href="monitoring.html" class="inline-flex items-center space-x-2 text-[#128c42] font-semibold text-sm group/link">
+                                <span>Enquire Now</span>
+                                <i data-lucide="arrow-right" class="w-4 h-4 group-hover/link:translate-x-1 transition-transform"></i>
+                            </a>
                         </div>
                     </div>
-                </a>
+                </div>
 
-                <!-- Service 4: Agile Framework -->
-                <a href="agile.html" class="glass-card rounded-3xl overflow-hidden shadow-xl img-hover-zoom flex flex-col group">
-                    <div class="h-52 overflow-hidden relative">
-                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Agile Framework" class="w-full h-full object-cover">
-                        <div class="absolute inset-0 bg-gradient-to-t from-white/95 via-transparent to-transparent"></div>
-                    </div>
-                    <div class="p-8 flex-1 flex flex-col justify-between space-y-4">
-                        <div>
-                            <div class="w-10 h-10 rounded-xl bg-green-50 flex items-center justify-center text-[#128c42] mb-3 shadow-sm">
-                                <i data-lucide="kanban" class="w-5 h-5"></i>
+                <!-- Card 4: Agile Delivery -->
+                <div class="min-w-[320px] md:min-w-[400px] flex-1 glass-card rounded-3xl overflow-hidden shadow-xl img-hover-zoom flex flex-col group">
+                    <div class="p-4">
+                        <div class="h-56 overflow-hidden rounded-2xl relative">
+                            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Agile Delivery" class="w-full h-full object-cover">
+                            <div class="absolute top-4 left-4">
+                                <span class="px-3 py-1 rounded-full bg-black/60 backdrop-blur-md text-white text-[11px] font-mono uppercase tracking-wider">Agile Delivery</span>
                             </div>
-                            <h4 class="text-xl font-bold text-textDark mb-2 group-hover:text-[#128c42] transition-colors">Agile Delivery Framework</h4>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-textDark mb-2">Agile Delivery Framework</h3>
                             <p class="text-textMuted text-sm leading-relaxed">
-                                Incremental project planning, sprint execution, daily standups, and structured retrospectives for predictable velocity.
+                                Incremental project planning, sprint execution, daily standups, and retrospective engineering coordination.
                             </p>
                         </div>
-                        <div class="text-xs font-semibold text-[#128c42] flex items-center gap-1 pt-2">
-                            <span>Explore Division</span>
-                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        <div class="pt-2">
+                            <a href="agile.html" class="inline-flex items-center space-x-2 text-[#128c42] font-semibold text-sm group/link">
+                                <span>Enquire Now</span>
+                                <i data-lucide="arrow-right" class="w-4 h-4 group-hover/link:translate-x-1 transition-transform"></i>
+                            </a>
                         </div>
                     </div>
-                </a>
+                </div>
 
-                <!-- Service 5: Security & Compliance -->
-                <a href="security.html" class="glass-card rounded-3xl overflow-hidden shadow-xl img-hover-zoom flex flex-col group md:col-span-2 lg:col-span-1">
-                    <div class="h-52 overflow-hidden relative">
-                        <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80" alt="Security & Compliance" class="w-full h-full object-cover">
-                        <div class="absolute inset-0 bg-gradient-to-t from-white/95 via-transparent to-transparent"></div>
-                    </div>
-                    <div class="p-8 flex-1 flex flex-col justify-between space-y-4">
-                        <div>
-                            <div class="w-10 h-10 rounded-xl bg-green-50 flex items-center justify-center text-[#128c42] mb-3 shadow-sm">
-                                <i data-lucide="shield-check" class="w-5 h-5"></i>
+                <!-- Card 5: Security & Compliance -->
+                <div class="min-w-[320px] md:min-w-[400px] flex-1 glass-card rounded-3xl overflow-hidden shadow-xl img-hover-zoom flex flex-col group">
+                    <div class="p-4">
+                        <div class="h-56 overflow-hidden rounded-2xl relative">
+                            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80" alt="Security & Compliance" class="w-full h-full object-cover">
+                            <div class="absolute top-4 left-4">
+                                <span class="px-3 py-1 rounded-full bg-black/60 backdrop-blur-md text-white text-[11px] font-mono uppercase tracking-wider">Security & Compliance</span>
                             </div>
-                            <h4 class="text-xl font-bold text-textDark mb-2 group-hover:text-[#128c42] transition-colors">Security & Compliance</h4>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-textDark mb-2">Security & Compliance Benefits</h3>
                             <p class="text-textMuted text-sm leading-relaxed">
-                                Scalable secure cloud architecture, end-to-end data encryption compliance, and automated backup & disaster recovery protocols.
+                                Scalable secure cloud architecture, end-to-end data encryption compliance, and automated backup & disaster recovery.
                             </p>
                         </div>
-                        <div class="text-xs font-semibold text-[#128c42] flex items-center gap-1 pt-2">
-                            <span>Explore Division</span>
-                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        <div class="pt-2">
+                            <a href="security.html" class="inline-flex items-center space-x-2 text-[#128c42] font-semibold text-sm group/link">
+                                <span>Enquire Now</span>
+                                <i data-lucide="arrow-right" class="w-4 h-4 group-hover/link:translate-x-1 transition-transform"></i>
+                            </a>
                         </div>
                     </div>
-                </a>
+                </div>
+
             </div>
         </div>
     </section>
@@ -601,6 +638,13 @@
         btn.addEventListener('click', () => {
             menu.classList.toggle('hidden');
         });
+
+        // Lenovo CES Style Carousel Slider Scroll Function
+        function scrollSlider(direction) {
+            const container = document.getElementById('slider-container');
+            const scrollAmount = 420;
+            container.scrollBy({ left: direction * scrollAmount, behavior: 'smooth' });
+        }
 
         // Contact Form Handler
         function handleContact(e) {
